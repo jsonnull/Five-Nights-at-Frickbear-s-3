@@ -18,6 +18,11 @@ from ..Helpers import is_option_enabled, get_option_value, format_state_prog_ite
 # calling logging.info("message") anywhere below in this file will output the message to both console and log file
 import logging
 
+
+MONEY_ROUTE_GOAL = 2
+ALL_ENDINGS_GOAL = 5
+LUNATIC_DIFFICULTY = 3
+
 ########################################################################################
 ## Order of method calls when the world generates:
 ##    1. create_regions - Creates regions and locations
@@ -46,11 +51,16 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
 def before_create_regions(world: World, multiworld: MultiWorld, player: int):
-    if world.options.goal.value == 2:
+    # All Endings permits the player to use any difficulty on each playthrough.
+    # Generate with the strictest supported logic so every honor-system mapping,
+    # including one or more Lunatic endings, is guaranteed to be completable.
+    if world.options.goal.value == ALL_ENDINGS_GOAL:
+        world.options.difficulty.value = LUNATIC_DIFFICULTY
+
+    if world.options.goal.value in (MONEY_ROUTE_GOAL, ALL_ENDINGS_GOAL):
         world.options.salvage_5.value = True
     else:
         world.options.salvage_5.value = False
-    pass
 
 # Called after regions and locations are created, in case you want to see or modify that information. Victory location is included.
 def after_create_regions(world: World, multiworld: MultiWorld, player: int):

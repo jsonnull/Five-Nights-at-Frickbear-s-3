@@ -1225,5 +1225,15 @@
       "Jumpscaresanity"
     ],
     "requires": "|King's Prize:1|"
+  },
+  {
+    "name": "All Endings",
+    "region": "Night 6",
+    "category": [
+      "Goal"
+    ],
+    "comment": "Complete all five endings. You may assign a different in-game difficulty to each ending and enforce that assignment on the honor system.",
+    "requires": "|Hatchet| AND |Springtrap| AND |Parts and Service Key| AND |Lefty| AND |395248| AND |Scrap Baby| AND |Locked Box Code| AND |Molten Freddy| AND |Progressive Present:4| AND |Freddy Mask| AND |Bonnie Mask| AND |Chica Mask| AND |Foxy Mask| AND |Talbert's Files| AND |@Circus Baby's Entertainment & Rentals Animatronics:4|",
+    "victory": true
   }
 ]

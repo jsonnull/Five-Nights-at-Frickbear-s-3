@@ -8,7 +8,8 @@
             ],
             "display_name": "The End Objective",
             "description": [
-                "Choose the ending for your run."
+                "Choose the ending for your run.",
+                "All Endings requires all five endings and uses Lunatic item logic, while allowing you to assign and honor any in-game difficulty for each ending."
             ],
             "aliases": {"easiest": 0},
             "hidden": false
@@ -85,7 +86,8 @@
             "description": [
                 "Choose the difficulty for your run.",
                 "A number of things in the game are changed based on your chosen difficulty, but the one that affects logic the most is the number of animatronics you need to salvage increasing.",
-                "For example, on Normal, you have to salvage two, but on Hard, you instead have to salvage three."
+                "For example, on Normal, you have to salvage two, but on Hard, you instead have to salvage three.",
+                "When the All Endings goal is selected, this option is ignored and Lunatic item logic is used so that you may safely use any difficulty for each ending."
             ],
             "values": {
                 "easy": 0,
